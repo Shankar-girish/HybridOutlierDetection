@@ -42,5 +42,10 @@ Each notebook evaluates:
 - TOS features are generated using k-NN, LOF, OCSVM, Isolation Forest, and LoOP.
 - Results are reproducible with fixed `random_state=42`.
 
+##Author
+
+Shankar Girish
+
+DOI: 10.5281/zenodo.18875815
 ---
 For questions or contributions, feel free to reach out!
